@@ -87,7 +87,7 @@ cat /challenge/files/pwncollege-flag
 
 **Command used:**
 ```bash
-pwncollege-9496
+pwncollege-890
 ```
 
 **Approach:** Typed `pwncollege`, pressed Tab to complete the command, then pressed Enter.
